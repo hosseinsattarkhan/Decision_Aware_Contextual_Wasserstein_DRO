@@ -1,0 +1,22 @@
+{
+ "seeds": "4401..4432",
+ "train_n": 250,
+ "test_n_per_shift": 700,
+ "shifts": [
+  0,
+  0.7,
+  1.4
+ ],
+ "downstream_radii": [
+  0,
+  0.15
+ ],
+ "da_training_radius": 0.15,
+ "tau": 0.5,
+ "da_alpha": 0.05,
+ "ridge_lambda": 0.0005,
+ "optimizer": "L-BFGS-B",
+ "primary_comparison": "DA minus NLL, held-out true conditional expected regret, shift 1.4, radius 0.15; paired t 95% CI over the 32 instances",
+ "success_criterion": "upper bound of the primary 95% CI < 0 and DA minus NLL mean KL(true||q) <= 0.1 at shift 1.4",
+ "notes": "Synthetic, correctly specified softmax data-generating mechanism; no test-based tuning; no instance exclusion."
+}
