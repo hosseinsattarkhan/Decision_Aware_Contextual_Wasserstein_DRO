@@ -52,4 +52,4 @@ All data are synthetic. The true conditional distribution belongs to the softmax
 
 ## Citation and license
 
-Archived version: https://doi.org/10.5281/zenodo.__________ (see `CITATION.cff`). Released under the MIT License (`LICENSE`).
+Archived version: [https://doi.org/10.5281/zenodo.24670779] (see `CITATION.cff`). Released under the MIT License (`LICENSE`).
